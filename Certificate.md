@@ -36,7 +36,7 @@ If you want to remove the certificate.
 
 <img src="https://s3.guerra24.net/projects/lrr/docs/uninstall_1.png"  width="400">
 
-2. Select **Trysted People > Certificates**
+2. Select **Trusted People > Certificates**
 
 <img src="https://s3.guerra24.net/projects/lrr/docs/uninstall_2.png"  width="400">
 

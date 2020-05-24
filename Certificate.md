@@ -2,7 +2,7 @@
 
 Due to how UWP works a certificate is required for installation when developer mode is disabled. Installing is very straightforward.
 
-1. [Download the cert file](https://s3.guerra24.net/projects/lrr/LRReader.UWP_14-8-2019.cer)
+1. [Download the cert file](https://s3.guerra24.net/cert/Guerra24-23-5-2020.cer)
 2. Open It.
 3. In the window, click **Install Certificate**.
 

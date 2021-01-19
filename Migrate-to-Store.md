@@ -42,4 +42,6 @@ Done!
 
 ## Notes
 
+If you are not planning on sideloading or running nightly I recommend removing the certificate, [instructions here](https://github.com/Guerra24/LRReader/wiki/Certificate#uninstalling-certificate).
+
 Synchronization between both sideload and store is impossible at this time, I recommend sticking with one or the other.

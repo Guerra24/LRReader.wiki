@@ -29,6 +29,7 @@ To allow localhost access.
 Once you have created the new profile and changed your settings continue with bookmark import.
 
 ## Import Bookmarks
+In the store release:
 
 1. Open the Bookmarks tab.
 2. Click the 3 dots, then click import.

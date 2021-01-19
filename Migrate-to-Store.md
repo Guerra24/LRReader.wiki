@@ -18,7 +18,9 @@ Make sure to update your existing sideload install to 1.5.5.0 to use the bookmar
 
 ## Profile
 
-Due to the difference in package id the settings and profiles need to be manually added, the process is the same as the sideload release.
+Due to the difference in package id the settings and profiles need to be manually added.
+
+Create a new profile with the same info, change settings to whatever you want, etc...
 
 If you're using a local-hosted instance (e.g. LANraragi on Windows), you will need to run this command:<br>
 `CheckNetIsolation loopbackexempt -a -n=63705Guerra24.LRReader_pd6jswmanqqw0`<br>

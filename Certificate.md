@@ -1,3 +1,5 @@
+This process has been automated through the new installer, please use that instead!
+
 ## Installing Certificate
 
 Due to how UWP works a certificate is required for installation when developer mode is disabled. Installing is very straightforward.
